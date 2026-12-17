@@ -134,7 +134,7 @@ The best estimator obtained through GridSearchCV was used to generate final Kagg
 
 ## 🏆 Kaggle Competition Result
 
-**Public Leaderboard Score: 0.76**
+**Public Leaderboard Score: 0.76315**
 
 The optimized Random Forest pipeline was used to predict survival outcomes for the unseen Kaggle test dataset.
 
